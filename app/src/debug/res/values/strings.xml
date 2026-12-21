@@ -1,0 +1,5 @@
+<resources>
+    <!-- Distinguish the two services when testing alongside a release install. -->
+    <string name="app_name" translatable="false">PocketDive Dev</string>
+    <string name="controls_name" translatable="false">PocketDive Controls (Dev)</string>
+</resources>
